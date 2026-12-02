@@ -270,6 +270,14 @@ cv:
           - Project Manager
         start_date: 2024-02-01
         # end_date: 2023-12-31
+
+      - name: Development of Autonomous Operation and Predictive Maintenance AI for Unmanned Food Waste Processing in Apartment Complexes
+        highlights:
+          - Korea Technology and Information Promotion Agency for SMEs
+          - Project Manager
+        start_date: 2026-07-01
+
+
       
 
     Skills:
