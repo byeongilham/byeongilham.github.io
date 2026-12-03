@@ -291,12 +291,7 @@ cv:
         icon: fa-solid fa-tag
         keywords: "Legged Systems, Model Predictive Control, Optimization, Physics-Informed Neural Network, Motion Planning"
 
-    Languages:
-      - name: Korean
-        summary: "Native speaker"
 
-      - name: English
-        summary: "Intermediate"
 
     
 
